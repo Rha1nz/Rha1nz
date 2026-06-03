@@ -1,16 +1,28 @@
-## Hi there 👋
+## Hi there, I'm Raen 👋
 
-<!--
-**Rha1nz/Rha1nz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Associate Systems Engineering Student & Tech Enthusiast. Passionate about software development, optimizing systems, and exploring the depths of cybersecurity.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on Improve my programing skills
-- 🌱 I’m currently learning IT
-- 👯 I’m looking to collaborate on projects about python
-- 🤔 I’m looking for help with my skills
-- 💬 Ask me about anything u want to know
-- 📫 How to reach me: Idk
-- 😄 Pronouns: he/He
-- ⚡ Fun fact: I like cats
--->
+### 🚀 About Me
+
+- 🔭 **Current Focus:** Sharpening my programming logic and building solid foundations in systems architecture.
+- 🌱 **Learning Path:** Deepening my knowledge in **Cybersecurity**, network auditing, and advanced Linux environments.
+- 👯 **Collaboration:** Open to collaborating on **Python** projects, automation scripts, and open-source tools.
+- 💬 **Ask me about:** Python basics, PC hardware optimization, or why custom-built rigs are better than laptops.
+- ⚡ **Fun Fact:** Big fan of cats, mechanical keyboards, and a good high-intensity workout.
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+*   **Languages:** Python (Core), Bash
+*   **OS / Environments:** Linux (Arch / Kali), Windows
+*   **Tools:** Git, GitHub, VS Code
+
+---
+
+### 📫 How to reach me
+
+*   **Discord:** `sundaynwn` *<!-- Opcional: puedes poner tu tag o borrar esta línea -->*
+*   **GitHub:** Right here! Feel free to open an issue or check out my repositories.
